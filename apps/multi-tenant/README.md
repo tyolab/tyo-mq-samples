@@ -5,8 +5,10 @@ tokens are bound to a realm, and producers, consumers, events, and
 subscriptions are invisible across realm boundaries.
 
 ```bash
-node apps/multi-tenant/demo.js
+npm run multi-tenant
 ```
+
+![multi-tenant demo output](../../docs/multi-tenant-terminal.png)
 
 ## What the demo shows
 

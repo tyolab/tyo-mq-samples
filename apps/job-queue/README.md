@@ -7,6 +7,8 @@ workers consumes them.
 npm run job-queue
 ```
 
+![job queue demo output](../../docs/job-queue-terminal.png)
+
 The demo walks through three scenarios:
 
 1. **Consumer group** — two workers subscribe with `{ group: 'workers' }`;

@@ -7,8 +7,10 @@ audit service going down *and the message server itself being killed*.
 Requires Node 22+ (the SQLite backend uses the built-in `node:sqlite`).
 
 ```bash
-node apps/audit-trail/demo.js
+npm run audit-trail
 ```
+
+![audit trail demo output](../../docs/audit-trail-terminal.png)
 
 ## What happens
 

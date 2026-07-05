@@ -7,6 +7,8 @@ their own command topic — the classic MQTT shape, over tyo-mq.
 node apps/iot-telemetry/demo.js
 ```
 
+![iot telemetry demo output](../../docs/iot-telemetry-terminal.png)
+
 Topic layout:
 
 ```

@@ -7,6 +7,8 @@ no service calls another directly.
 node apps/microservices/demo.js
 ```
 
+![microservices demo output](../../docs/microservices-terminal.png)
+
 ```
 storefront ──checkout──▶ order-service ──order-placed──▶ inventory-service
                                │                              │

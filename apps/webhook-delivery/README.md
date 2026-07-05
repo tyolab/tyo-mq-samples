@@ -8,6 +8,8 @@ dead-lettered — visibly, with a reason — when an endpoint stays dead.
 npm run webhook-delivery
 ```
 
+![webhook delivery demo output](../../docs/webhook-delivery-terminal.png)
+
 ## The moving parts
 
 - **platform** — a producer emitting `invoice.paid` / `user.created` events.

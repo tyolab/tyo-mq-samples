@@ -22,6 +22,7 @@ npm run job-queue     # the 60-second tour: groups, durability, retry, DLQ
 | App | Run | What it shows |
 |-----|-----|---------------|
 | [Job queue](apps/job-queue) | `npm run job-queue` | A dispatcher and a worker pool: consumer-group load balancing, durable delivery with ACK, retry of a poison job, and inspecting the dead-letter queue over the HTTP API |
+| [Webhook delivery](apps/webhook-delivery) | `npm run webhook-delivery` | Stripe-style webhooks: signed POSTs to customer endpoints, ACK on 2xx, retry with backoff while an endpoint is down, DLQ when it stays dead |
 | [Browser chat](apps/chat) | `npm run chat` | A real-time chat page using the browserified tyo-mq client — the backend is a plain tyo-mq server with zero chat-specific code |
 | [IoT telemetry](apps/iot-telemetry) | `node apps/iot-telemetry/demo.js` | Simulated devices on hierarchical topics, one wildcard subscription monitoring the whole fleet, and targeted commands back to a hot device |
 | [Microservices events](apps/microservices) | `node apps/microservices/demo.js` | Four separate Node processes (storefront → order → inventory → email) integrating through events, with no direct calls between services |
@@ -54,7 +55,7 @@ or individually:
 
 ## Ports
 
-Each sample uses its own port in the 17361–17372 range so they never collide
+Each sample uses its own port in the 17361–17383 range so they never collide
 with each other or with a real tyo-mq server on the default port (17352). The
 chat app uses 17352 + 3000 by default; override with `MQ_PORT` / `PORT`.
 

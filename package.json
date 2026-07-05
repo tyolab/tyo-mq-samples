@@ -7,6 +7,7 @@
   "scripts": {
     "chat": "node apps/chat/server.js",
     "job-queue": "node apps/job-queue/demo.js",
+    "webhook-delivery": "node apps/webhook-delivery/demo.js",
     "cookbook": "node cookbook/run-all.js",
     "cookbook:01": "node cookbook/01-hello-pubsub.js",
     "cookbook:02": "node cookbook/02-durable-ack.js",

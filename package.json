@@ -1,0 +1,38 @@
+{
+  "name": "tyo-mq-samples",
+  "version": "0.1.0",
+  "description": "Runnable samples for tyo-mq: pub/sub, durable delivery with ACK/retry/DLQ, topic wildcards, consumer groups, broadcast, auth realms, and the HTTP observability API",
+  "private": true,
+  "license": "Apache-2.0",
+  "scripts": {
+    "chat": "node apps/chat/server.js",
+    "job-queue": "node apps/job-queue/demo.js",
+    "cookbook": "node cookbook/run-all.js",
+    "cookbook:01": "node cookbook/01-hello-pubsub.js",
+    "cookbook:02": "node cookbook/02-durable-ack.js",
+    "cookbook:03": "node cookbook/03-topics-wildcards.js",
+    "cookbook:04": "node cookbook/04-consumer-groups.js",
+    "cookbook:05": "node cookbook/05-broadcast.js",
+    "cookbook:06": "node cookbook/06-auth-realms.js",
+    "cookbook:07": "node cookbook/07-http-api.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "tyo-mq": "^0.13.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tyolab/tyo-mq-samples.git"
+  },
+  "author": "TYO Lab",
+  "keywords": [
+    "tyo-mq",
+    "pubsub",
+    "message-queue",
+    "socket.io",
+    "examples",
+    "samples"
+  ]
+}

@@ -30,9 +30,9 @@ npm run job-queue     # the 60-second tour: groups, durability, retry, DLQ
 | [IoT telemetry](apps/iot-telemetry) | `node apps/iot-telemetry/demo.js` | Simulated devices on hierarchical topics, one wildcard subscription monitoring the whole fleet, and targeted commands back to a hot device |
 | [Microservices events](apps/microservices) | `node apps/microservices/demo.js` | Four separate Node processes (storefront → order → inventory → email) integrating through events, with no direct calls between services |
 
-The ops dashboard — every order event arrives through a single `orders/#` subscription:
+The ops dashboard, live — every order event arrives through a single `orders/#` subscription:
 
-![tyo-mq ops dashboard](docs/ops-dashboard-screenshot.png)
+![tyo-mq ops dashboard](docs/ops-dashboard.gif)
 
 The chat app in action — two browser windows talking through tyo-mq:
 

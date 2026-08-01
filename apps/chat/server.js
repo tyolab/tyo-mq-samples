@@ -29,7 +29,7 @@ mq.logger.set_level('WARN');
 mq.start(MQ_PORT);
 
 const PUBLIC_DIR = path.join(__dirname, 'public');
-const CLIENT_BUNDLE = require.resolve('tyo-mq/web/client/tyo-mq-client.js');
+const CLIENT_BUNDLE = require.resolve('tyo-mq-client/web/client/tyo-mq-client.js');
 
 const TYPES = {
     '.html': 'text/html; charset=utf-8',

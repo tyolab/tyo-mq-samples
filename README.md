@@ -69,4 +69,7 @@ dashboard on 17354 + 3001; override with `MQ_PORT` / `PORT`.
 
 ## License
 
-Apache-2.0, same as tyo-mq.
+Apache-2.0. These samples use [tyo-mq-client](https://github.com/tyolab/tyo-mq-client)
+(Apache-2.0) to connect, and a local [tyo-mq](https://github.com/tyolab/tyo-mq)
+broker (AGPL-3.0-or-later) to run against — you only deal with AGPL if you
+self-host or modify the broker itself.

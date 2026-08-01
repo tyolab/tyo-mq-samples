@@ -14,7 +14,8 @@
 
 'use strict';
 
-const { Server, Factory } = require('tyo-mq');
+const { Server } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 const PORT = 17363;
 

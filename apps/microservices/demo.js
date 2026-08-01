@@ -19,7 +19,8 @@
 
 const path = require('path');
 const { fork } = require('child_process');
-const { Server, Factory } = require('tyo-mq');
+const { Server } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 const PORT = 17372;
 

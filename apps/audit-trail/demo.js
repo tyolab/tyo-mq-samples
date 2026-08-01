@@ -22,7 +22,7 @@
 const fs = require('fs');
 const path = require('path');
 const { fork } = require('child_process');
-const { Factory } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 if (Number(process.versions.node.split('.')[0]) < 22) {
     console.error('This demo needs the built-in node:sqlite module (Node 22+).');

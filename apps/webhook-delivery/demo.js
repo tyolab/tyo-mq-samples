@@ -22,7 +22,8 @@
 
 const crypto = require('crypto');
 const http = require('http');
-const { Server, Factory } = require('tyo-mq');
+const { Server } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 const PORT = 17373;
 

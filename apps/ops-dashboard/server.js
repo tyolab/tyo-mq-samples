@@ -23,7 +23,8 @@
 const fs = require('fs');
 const http = require('http');
 const path = require('path');
-const { Server, Factory } = require('tyo-mq');
+const { Server } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 const MQ_PORT = Number(process.env.MQ_PORT) || 17354;
 const HTTP_PORT = Number(process.env.PORT) || 3001;

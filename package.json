@@ -24,7 +24,8 @@
     "node": ">=18"
   },
   "dependencies": {
-    "tyo-mq": "^0.13.0"
+    "tyo-mq": "^0.13.0",
+    "tyo-mq-client": "^0.1.0"
   },
   "repository": {
     "type": "git",

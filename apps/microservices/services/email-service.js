@@ -6,7 +6,7 @@
 
 'use strict';
 
-const { Factory } = require('tyo-mq');
+const { Factory } = require('tyo-mq-client');
 
 const PORT = Number(process.env.MQ_PORT) || 17372;
 const quiet = { log() {}, info() {}, warn() {}, debug() {}, error: console.error };

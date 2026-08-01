@@ -17,7 +17,8 @@
 
 'use strict';
 
-const { Server, Factory, Authorization } = require('tyo-mq');
+const { Server } = require('tyo-mq');
+const { Factory, Authorization } = require('tyo-mq-client');
 
 const PORT = 17374;
 const ADMIN_TOKEN = 'demo-admin-token';
